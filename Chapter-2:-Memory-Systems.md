@@ -1,4 +1,3 @@
-# Chapter 2: Computer Memory Systems
 ## 2.1 The Memory Hierarchy
 Memory in modern computer systems is a collection of many different devices with different physical characteristics and modes of operation, because no mory device possesses all the characteristics we consider ideal. By combining multiple types of memory devices in one system, we hope to obtain the advantages of each while minimizing their disadvantages. 
 ### 2.1.1 Characteristics of an Ideal Memory
